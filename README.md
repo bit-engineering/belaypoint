@@ -41,7 +41,7 @@ it unseals BelayPoint after every restart. Then apply the container
 settings from [Hardening](docs/hardening.md#container).
 
 Releases are tagged `v0.1.0` and published as the image tags `0.1.0`,
-`0.1` and `latest`; `dev` is built from `master`.
+`0.1` and `latest`; the `dev` image is built from the `dev` branch.
 
 ## Features
 

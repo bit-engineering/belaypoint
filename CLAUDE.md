@@ -107,8 +107,8 @@ Run `go vet` and `go test ./... -race` before every commit.
 - Table-driven tests; job tests use a fake `restic.Runner` and must cover:
   lock conflict with retry, job while sealed (refused), seal during a running
   job (job finishes, secrets are not reused afterwards).
-- Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
-- Changes are committed directly to `master`, one concern per commit.
+- Branching, releases and commit style: see `docs/workflows/dev-main.md`
+  and `docs/CODING-STYLE.md`.
 
 ## Hard rules (security-critical)
 

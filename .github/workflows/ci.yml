@@ -1,12 +1,18 @@
-# Checks on every push to master and on pull requests: the same commands
-# as before a local commit (see CLAUDE.md).
+# Checks on every push to dev and on pull requests: the same commands
+# as in docs/TESTING.md.
 name: ci
 
 on:
   push:
-    branches: [master]
+    branches: [dev]
   pull_request:
-  workflow_call: # reused by the release workflow
+  workflow_call: # reused by the release workflows
+    inputs:
+      branch:
+        description: Branch or ref to check out; defaults to the triggering SHA
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -16,6 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch || github.sha }}
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
@@ -28,12 +36,18 @@ jobs:
       - uses: golangci/golangci-lint-action@v8
         with:
           version: v2.15.0
+          args: fmt --diff
+      - uses: golangci/golangci-lint-action@v8
+        with:
+          version: v2.15.0
 
   image:
     # The release image must keep building (not pushed here).
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch || github.sha }}
       - uses: docker/setup-buildx-action@v3
       - uses: docker/build-push-action@v6
         with:

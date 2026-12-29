@@ -5,8 +5,9 @@ Go 1.26+, restic.
 ```sh
 go build ./...
 go vet ./...
-go test ./... -race
+go test -race ./...
 golangci-lint run
+golangci-lint fmt --diff
 docker build -f deploy/Dockerfile -t belaypoint:dev .
 ```
 

@@ -53,4 +53,4 @@ does not match the owner of the repositories. A rest-server without
 | Tag | Meaning |
 |---|---|
 | `<major>.<minor>.<patch>`, `<major>.<minor>`, `latest` | releases |
-| `dev` | untested build of `master`; the only tag until the first release |
+| `dev` | untested build of the `dev` branch |
