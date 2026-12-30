@@ -36,10 +36,7 @@ jobs:
       - uses: golangci/golangci-lint-action@v8
         with:
           version: v2.15.0
-          args: fmt --diff
-      - uses: golangci/golangci-lint-action@v8
-        with:
-          version: v2.15.0
+      - run: golangci-lint fmt --diff
 
   image:
     # The release image must keep building (not pushed here).
