@@ -1,6 +1,6 @@
 # AGENTS.md — BelayPoint
 
-<!-- conventions-sync: a7439691c9c744175a61bc10f6650bdb39d39322 -->
+<!-- conventions-sync: 9cf01287ce615009b75b07deb2729b359f271b0f -->
 <!-- conventions-version: v0.1.1 -->
 
 Binding: read [docs/CODING-STYLE.md](docs/CODING-STYLE.md) before writing or reviewing code or docs, before committing, before pushing, and before filing or closing issues. Not sure which doc you need? [docs/README.md](docs/README.md) is the router.
