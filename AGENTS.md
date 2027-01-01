@@ -1,9 +1,13 @@
 # AGENTS.md — BelayPoint
 
-<!-- conventions-sync: 9cf01287ce615009b75b07deb2729b359f271b0f -->
-<!-- conventions-version: v0.1.1 -->
+<!-- conventions-sync: 99b448f3bd388871d5e3efd23b684e50295ec438 -->
+<!-- conventions-version: v0.1.2 -->
 
 Binding: read [docs/CODING-STYLE.md](docs/CODING-STYLE.md) before writing or reviewing code or docs, before committing, before pushing, and before filing or closing issues. Not sure which doc you need? [docs/README.md](docs/README.md) is the router.
+
+## External posting rule (standing)
+
+Before posting, commenting, filing issues/PRs, or changing anything in any project or service outside the repository currently being worked in, always: 1. Ask first. 2. Display the FULL text to be posted or changed. 3. Wait for explicit confirmation. Reading, searching, and drafting need no confirmation.
 
 workflow: dev-main
 
