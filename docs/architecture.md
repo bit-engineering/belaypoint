@@ -227,9 +227,7 @@ A repository password is entered once per repository in the UI (overview,
 Leading and trailing whitespace is removed, as restic does for
 `--password-file` (issue #3). A stored password can be removed again; only
 BelayPoint loses access. Without a restic binary BelayPoint still starts;
-passwords then cannot be checked or stored. Optionally BelayPoint can add a
-dedicated key with `restic key add`, so the client's password is not needed
-after that and BelayPoint's access can be revoked separately.
+passwords then cannot be checked or stored.
 
 ## Repositories
 
