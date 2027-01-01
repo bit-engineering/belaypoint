@@ -2,8 +2,8 @@
 
 > **Audience:** everyone working in BelayPoint — humans and coding agents; start here for binding project rules and conventions sync.
 
-<!-- conventions-sync: fa06c9e4c0bf8abeef0387e1e060ec8c467e4768 -->
-<!-- conventions-version: v0.1.3 -->
+<!-- conventions-sync: bcedac0b0c571243108968de512f3b6df4d5c925 -->
+<!-- conventions-version: v0.1.4 -->
 
 Binding: read [docs/CODING-STYLE.md](docs/CODING-STYLE.md) before writing or reviewing code or docs, before committing, before pushing, and before filing or closing issues. Not sure which doc you need? [docs/README.md](docs/README.md) is the router.
 
@@ -31,7 +31,7 @@ Task-triggered pointers (binding — agents don't auto-load pointed-to files):
 - [sync] .vibe/skills/              <!-- shared skills: audit-and-fix, maintain-and-fix, conventions-sync -->
 - [sync] scripts/conventions-sync.sh
 
-## Template sync (3-way merge suggested)
+## Template sync (3-way merge suggested into the target, never applied)
 
 - [template] docs/AGENTS.template.md → AGENTS.md
 
