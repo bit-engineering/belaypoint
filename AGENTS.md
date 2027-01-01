@@ -1,5 +1,7 @@
 # AGENTS.md — BelayPoint
 
+> **Audience:** everyone working in BelayPoint — humans and coding agents; start here for binding project rules and conventions sync.
+
 <!-- conventions-sync: 99b448f3bd388871d5e3efd23b684e50295ec438 -->
 <!-- conventions-version: v0.1.2 -->
 
@@ -25,8 +27,8 @@ Task-triggered pointers (binding — agents don't auto-load pointed-to files):
 - [sync] docs/RELEASE.md
 - [sync] docs/README.md
 - [sync] docs/workflows/dev-main.md
-- [sync] docs/lang/go.md
-- [sync] .vibe/skills/
+- [sync] docs/lang/go.md            <!-- one line per language this repo uses; delete unused -->
+- [sync] .vibe/skills/              <!-- shared skills: audit-and-fix, maintain-and-fix, conventions-sync -->
 - [sync] scripts/conventions-sync.sh
 
 ## Project files — [project] pointers (never touched by the sync script)
@@ -38,8 +40,10 @@ Task-triggered pointers (binding — agents don't auto-load pointed-to files):
 - [project] docs/security.md — threat model
 - [project] docs/configuration.md — configuration reference
 
-Project-specific content lives in the [project] files above — prefer these.
-Local modifications of synced files are allowed when they stay diff-friendly
-(additive; no rewrites of upstream lines). BelayPoint's user documentation
-also lives in `docs/`, next to the synced conventions docs; `docs/README.md`
-routes the conventions docs.
+BelayPoint's user documentation also lives in `docs/`, next to the synced
+conventions docs; `docs/README.md` routes the conventions docs.
+
+Project-specific content (build commands, layout, architecture) lives in the
+[project] files above — prefer these. Local modifications of synced files are
+allowed when they stay diff-friendly (additive; no rewrites of upstream lines);
+the sync script flags patches that no longer apply cleanly for hand-merging.
