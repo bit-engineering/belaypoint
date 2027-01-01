@@ -43,6 +43,9 @@ settings from [Hardening](docs/hardening.md#container).
 Releases are tagged `v0.1.0` and published as the image tags `0.1.0`,
 `0.1` and `latest`; the `dev` image is built from the `dev` branch.
 
+Upgrading from v0.1.0 to v0.2.0 requires updating external module and image
+references; see [the migration note](docs/migration-v0.2.0.md).
+
 ## Features
 
 - [**Repository maintenance**](docs/maintenance.md): retention policy with

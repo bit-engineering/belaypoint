@@ -50,6 +50,10 @@ does not match the owner of the repositories. A rest-server without
 
 `ghcr.io/bit-engineering/belaypoint`.
 
+Upgrading from v0.1.0? See
+[Migration from v0.1.0 to v0.2.0](migration-v0.2.0.md) for the required
+image, module, and repository URL changes.
+
 | Tag | Meaning |
 |---|---|
 | `<major>.<minor>.<patch>`, `<major>.<minor>`, `latest` | releases |
